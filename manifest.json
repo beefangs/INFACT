@@ -1,15 +1,22 @@
 {
-  "name": "YudaFinance AI",
-  "short_name": "YudaFinance",
-  "start_url": ".",
+  "name": "Dompetin - Catat Keuangan",
+  "short_name": "Dompetin",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F6F7F4",
   "theme_color": "#133C2D",
   "icons": [
     {
-      "src": "https://cdn-icons-png.flaticon.com/512/2830/2830284.png",
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
